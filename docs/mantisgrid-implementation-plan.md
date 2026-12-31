@@ -1,8 +1,8 @@
-# MantisGrid Hackathon Implementation Plan
+# MantisGrid Event Implementation Plan
 
 ## Purpose
 
-This is the living implementation plan for the MantisGrid hackathon work. Codex should update this document at the end of each phase to capture status, validation, risks, and changes to the Plan of Record.
+This is the living implementation plan for the MantisGrid event work. Codex should update this document at the end of each phase to capture status, validation, risks, and changes to the Plan of Record.
 
 This document is intentionally operational. The Track 1 and Track 2 POR docs explain the strategy.
 
@@ -17,17 +17,17 @@ Workspace update:
 - Repo currently contains planning docs only; no implementation has started yet.
 - Runtime decision: develop locally where useful, but final Track 2 judging requires root-level Docker Compose and a dashboard served on `:3000`.
 - Latest Track 2 event details (recorded from the challenge slide) are captured in `docs/mantisgrid-track2-cluster-efficiency-por.md`: four months of GPU-cluster data, 74,849 jobs, 195 users, 594,000 GPU-hours, MantisGrid API insights, MCP server tooling, and judging emphasis on data storytelling.
-- Official repo cloned at `$HOME/Work/Hackathon/hackathon-2026-official`; Track 2 source of truth is `track-2/`.
+- Official repo cloned at `$HOME/Work/mantisgrid-official`; Track 2 source of truth is `track-2/`.
 
 Current docs:
 
 - `mantisgrid-track2-cluster-efficiency-por.md`
-- `mantisgrid-codex-hackathon-guidelines.md`
-- `mantisgrid-hackathon-implementation-plan.md`
+- `mantisgrid-codex-guidelines.md`
+- `mantisgrid-implementation-plan.md`
 
 Important:
 
-At the start of the hackathon, Codex should ask the humans for the latest event updates before beginning implementation. New official details may override assumptions captured in the POR docs and this implementation plan.
+At the start of the event, Codex should ask the humans for the latest event updates before beginning implementation. New official details may override assumptions captured in the POR docs and this implementation plan.
 
 ## Working Agreements
 
@@ -40,7 +40,7 @@ At the start of the hackathon, Codex should ask the humans for the latest event 
 
 ## Team Coordination
 
-- Four people are working across the hackathon: two on Track 1 and two on Track 2.
+- Four people are working across the event: two on Track 1 and two on Track 2.
 - Track 2 work should assume two human collaborators may be editing the repo at the same time.
 - Before any commit or push, check `git status`, fetch the latest remote state, and integrate remote work with a normal pull/rebase.
 - Do not force-push or rewrite shared history unless the whole team explicitly agrees.
@@ -64,11 +64,11 @@ Status: `not_started`
 
 Objective:
 
-Confirm hackathon-provided updates, assets, API instructions, credentials, local runtime requirements, judging criteria, eval data, and whether MCP is required or optional.
+Confirm event-provided updates, assets, API instructions, credentials, local runtime requirements, judging criteria, eval data, and whether MCP is required or optional.
 
 Deliverables:
 
-- Captured start-of-hackathon update notes.
+- Captured start-of-event update notes.
 - Inventory of available datasets, APIs, docs, and sample eval data.
 - Confirmed official `docker compose up` dashboard startup expectation.
 - MantisGrid API and MCP tool inventory.
@@ -582,7 +582,7 @@ Status: `not_started`
 
 Objective:
 
-Prepare final hackathon demo flow and verify both selected tracks work.
+Prepare final event demo flow and verify both selected tracks work.
 
 Deliverables:
 
@@ -649,7 +649,7 @@ Next recommended phase:
 ## Open Coordination Questions
 
 - Which track should be implemented first if time is limited?
-- Will the event provide sample API credentials before the hackathon begins?
+- Will the event provide sample API credentials before the event begins?
 - Will public eval data be large enough to support Track 1 tuning?
 - Will Track 2 have labels/expected findings, or will judging be qualitative?
 - Are external LLM APIs allowed during judging?

@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "title": "MantisGrid Hackathon \u2014 Track 2 claims.json",
+ "title": "MantisGrid Event \u2014 Track 2 claims.json",
  "description": "Your numbers, machine-readable. The dashboard is for the CFO; this file is for the judges. Every field is optional except recoverable_gpu_hours. Omit what you did not investigate \u2014 an omitted field costs you nothing, a confidently wrong one costs you a lot.",
  "type": "object",
  "required": [

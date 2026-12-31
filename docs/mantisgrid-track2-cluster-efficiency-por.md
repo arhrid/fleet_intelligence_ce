@@ -1,12 +1,12 @@
-# MantisGrid Hackathon Track 2: Cluster Efficiency POR
+# MantisGrid Event Track 2: Cluster Efficiency POR
 
 ## Purpose
 
-This document captures the current Plan of Record (POR) for MantisGrid Hackathon Track 2: Cluster Efficiency. It separates confirmed hackathon facts from proposed implementation choices and gives a practical build/tuning plan for the hackathon.
+This document captures the current Plan of Record (POR) for MantisGrid Event Track 2: Cluster Efficiency. It separates confirmed event facts from proposed implementation choices and gives a practical build/tuning plan for the event.
 
 Track 2 should be treated as a cluster-behavior and business-impact problem: use telemetry and MantisGrid insights to help users understand cluster performance, uptime, utilization, and cost inefficiencies.
 
-## Confirmed Hackathon Facts
+## Confirmed Event Facts
 
 Based on the event materials and discussion so far:
 
@@ -20,7 +20,7 @@ Based on the event materials and discussion so far:
 - The challenge is to find the 20% of waste or inefficiency the CFO has been asked to cut.
 - The challenge is to build an interactive dashboard that shows cluster behavior and identifies inefficiencies.
 - The expected deliverables are a dashboard that comes up with one command, a chatbot or agent using MCP tools, headline numbers in a fixed format with ranges rather than single guesses, and a short report explaining what was found and how.
-- The official repo is cloned at `$HOME/Work/Hackathon/hackathon-2026-official`; Track 2 materials are under `track-2/`.
+- The official repo is cloned at `$HOME/Work/mantisgrid-official`; Track 2 materials are under `track-2/`.
 - Official submission requires `docker-compose.yml`, `claims.json`, and `REPORT.md` at the repository root.
 - Judges run `docker compose up` and open the dashboard on `:3000`.
 - The official API service reads generated data from `./data/`; data must not be committed.
@@ -32,7 +32,7 @@ Based on the event materials and discussion so far:
 
 Based on discussion so far:
 
-- MantisGrid APIs are expected to be available for accessing hackathon data or insights.
+- MantisGrid APIs are expected to be available for accessing event data or insights.
 - MCP support is expected for agent/chatbot access, but the current plan is to run the project locally without Docker.
 - Direct MantisGrid API calls may also be possible.
 - The challenge slide explicitly asks teams to build a chatbot or agent using MCP tools, so MCP should be treated as a first-class integration path for Track 2.
@@ -175,7 +175,7 @@ Use the official Track 2 runtime shape:
 Rationale:
 
 - Keeps both tracks on a shared local stack.
-- Reduces setup overhead during the hackathon.
+- Reduces setup overhead during the event.
 - Lets the team reuse data access, caching, schemas, and UI patterns.
 - Avoids cloud deployment or Kubernetes setup as first-order work.
 

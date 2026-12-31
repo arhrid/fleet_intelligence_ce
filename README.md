@@ -6,9 +6,9 @@ and what breaks if she's wrong?"*
 See `Project-overview.md` for the original build spec and `REPORT.md` for the
 findings writeup. `claims.json` has the machine-readable numbers. Earlier
 team planning docs are preserved in `docs/` (`original-planning-README.md`,
-`mantisgrid-hackathon-implementation-plan.md`,
+`mantisgrid-implementation-plan.md`,
 `mantisgrid-track2-cluster-efficiency-por.md`,
-`mantisgrid-codex-hackathon-guidelines.md`).
+`mantisgrid-codex-guidelines.md`).
 
 ## AI disclosure
 
