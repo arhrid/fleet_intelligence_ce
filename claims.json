@@ -3,12 +3,12 @@
 
   "recoverable_gpu_hours": {
     "point": 230970,
-    "low": 107976,
-    "high": 313105,
+    "low": 107989,
+    "high": 313094,
     "confidence": 0.55,
-    "basis": "Every job in the 74,849-job / 195-user MIT HPCA'22 trace (jobs = scheduler rows with matching DCGM telemetry) is assigned exactly one waste category, in priority order: node hardware fault > never-computed failure > wallclock kill > slow cancellation (CANCELLED jobs held 4+ hours before the user cancelled) > GPU-not-needed (COMPLETED at 0% SM utilization) > idle interactive session (0% SM utilization). No GPU-hour is counted in more than one category, and every dollar is priced against measured DCGM execution time ($2.50/GPU-hour), never allocated/held time — a job that never touched the GPU costs $0 in this model regardless of how long it sat broken. 'Fact' categories (hardware faults, scheduler wallclock kills = 107,976 GPU-h) form the low bound. 'Judgment' categories (slow cancellations, zero-utilization completions, idle interactive sessions = 178,861 + 12,299 + 13,967 = 205,127 GPU-h) are each confidence-weighted (0.6 / 0.65 / 0.55) into the point estimate and taken at face value for the high bound. The point estimate is dominated by the slow-cancellation call, which is the single biggest judgment call in this analysis — see cancelled_rationale."
+    "basis": "Every job in the 74,849-job / 195-user MIT HPCA'22 trace (jobs = scheduler rows with matching DCGM telemetry) is assigned exactly one waste category, in priority order: node hardware fault > never-computed failure > wallclock kill > slow cancellation (CANCELLED jobs held 4+ hours before the user cancelled) > GPU-not-needed (COMPLETED at 0% SM utilization) > idle interactive session (0% SM utilization). No GPU-hour is counted in more than one category, and every dollar is priced against measured DCGM execution time ($2.50/GPU-hour), never allocated/held time — a job that never touched the GPU costs $0 in this model regardless of how long it sat broken. 'Fact' categories (hardware faults, scheduler wallclock kills = 107,989 GPU-h) form the low bound. 'Judgment' categories (slow cancellations, zero-utilization completions, idle interactive sessions = 178,861 + 12,299 + 13,944 = 205,105 GPU-h) are each confidence-weighted (0.6 / 0.65 / 0.55) into the point estimate and taken at face value for the high bound. The point estimate is dominated by the slow-cancellation call, which is the single biggest judgment call in this analysis — see cancelled_rationale."
   },
-  "recoverable_usd": { "point": 577425, "low": 269941, "high": 782761 },
+  "recoverable_usd": { "point": 577425, "low": 269973, "high": 782736 },
 
   "cancelled_is_waste": false,
   "cancelled_rationale": "CANCELLED jobs (203,054 measured GPU-hours, 34.3% of all compute, 9,290 jobs) are NOT treated as blanket waste: a researcher killing a bad run within minutes and resubmitting with fixed arguments is healthy iteration, not waste, and blaming it as such would make the dashboard actively wrong for the majority of cancellations. The actionable subset is the 3,050 CANCELLED jobs held for 4+ hours before the user cancelled — 178,861 GPU-hours of excess hold time, priced as 'slow cancellation of idle jobs' and included in the recoverable estimate above. That subset, not the full CANCELLED bucket, is what a 4h idle-notification policy would actually recover.",
@@ -25,7 +25,7 @@
       "node": "r2215649-n410412",
       "window": 0,
       "cause": "hardware",
-      "reasoning": "98.5% failure rate in its densest 48h window, 197/201 failures sharing exit code 2. Affected users fail 26.1% elsewhere (3.77x baseline).",
+      "reasoning": "98.5% failure rate in its densest 48h window, 197/201 failures sharing exit code 2. Affected users fail 26.1% elsewhere (3.78x baseline).",
       "verdict": "act"
     }
   ],

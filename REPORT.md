@@ -8,7 +8,7 @@ cluster burned **592,252 measured GPU-hours** ($1.48M at $2.50/GPU-hour). Only
 the rest was lost to cancellation, timeout, failure, or completing at ~0%
 utilization.
 
-**Estimated recoverable: $269,941 – $782,761** (point estimate **$577,425**,
+**Estimated recoverable: $269,973 – $782,736** (point estimate **$577,425**,
 i.e. 230,970 GPU-hours), if every recommendation below is executed. This is a
 deliberately wide, calibrated range — see §4 for why, and `claims.json` for
 the full basis.
@@ -65,9 +65,9 @@ Ranked by dollar savings (not severity) in the SRE tab:
 | Slow cancellation of idle jobs | 3,050 jobs | $178.9K – $447.2K | Judgment |
 | Repeat-failure users | 31 users | $34K – $102K | Judgment |
 | GPU not needed | 4,817 jobs | $13.8K – $30.7K | Judgment |
-| Idle interactive sessions | 1,583 jobs | $12.2K – $34.9K | Judgment |
+| Idle interactive sessions | 1,579 jobs | $12.2K – $34.9K | Judgment |
 | Array mass failures | 420 arrays / 6,666 tasks | $5.1K | Fact |
-| Bad node(s): hardware fault | 7 nodes / 1,001 jobs | $83.8K | Fact |
+| Bad node(s): hardware fault | 6 nodes / 991 jobs | $116 | Fact |
 | Never-computed failures | 1,136 jobs | $0 (engineering hygiene) | Fact |
 
 Each row is a specific, actionable policy, not "improve utilization" — see
@@ -88,7 +88,7 @@ except for the subset held 4+ hours before cancellation, which *is* counted.
 If cancellations are actually deliberate, disciplined behavior (kill fast,
 resubmit fast), our estimate is close to right. If a large share of "quick"
 cancellations are actually abandoned/forgotten work we didn't catch with the
-4-hour threshold, the true recoverable number is higher than our $782,761
+4-hour threshold, the true recoverable number is higher than our $782,736
 ceiling. We chose not to guess further in that direction because doing so
 risks framing normal research iteration as employee waste — see
 `claims.json`'s `cancelled_rationale`.
