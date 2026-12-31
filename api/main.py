@@ -28,7 +28,7 @@ limiter = Limiter(key_func=get_remote_address,
                   default_limits=[_RATE] if _RATE else [], enabled=bool(_RATE))
 
 app = FastAPI(
-    title="MGAI API (hackathon facsimile)",
+    title="MGAI API (facsimile)",
     version="1.0.0",
     description=(
         "**Layer A** mirrors MantisGrid's production API — same paths and "

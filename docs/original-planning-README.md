@@ -1,6 +1,6 @@
 # MantisGrid Cluster Efficiency
 
-Barebones project repository for the MantisGrid Hackathon Track 2: GPU Cluster Efficiency.
+Barebones project repository for the MantisGrid Event Track 2: GPU Cluster Efficiency.
 
 ## Goal
 
@@ -56,7 +56,7 @@ The project is currently in planning mode. The challenge slide describes the dat
 
 ## Next Steps
 
-1. Confirm final hackathon instructions, dataset format, MCP/API access, credentials, and judging criteria.
+1. Confirm final event instructions, dataset format, MCP/API access, credentials, and judging criteria.
 2. Add a minimal local Python project skeleton.
 3. Implement a file-backed, MCP-backed, or API-backed data ingestion stub.
 4. Build the first deterministic dashboard views.
@@ -66,5 +66,5 @@ The project is currently in planning mode. The challenge slide describes the dat
 ## Docs
 
 - `docs/mantisgrid-track2-cluster-efficiency-por.md`
-- `docs/mantisgrid-hackathon-implementation-plan.md`
-- `docs/mantisgrid-codex-hackathon-guidelines.md`
+- `docs/mantisgrid-implementation-plan.md`
+- `docs/mantisgrid-codex-guidelines.md`
