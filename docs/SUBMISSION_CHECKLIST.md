@@ -61,7 +61,7 @@ looks structurally sound" with one non-blocking warning (no top-level
 
 ## What's genuinely distinctive about this submission (for the demo/pitch)
 
-- A calibrated recoverable range ($269,941–$782,761), not a single guessed
+- A calibrated recoverable range ($269,973–$782,736), not a single guessed
   number, split into "fact" (hardware faults, wallclock kills) vs "judgment"
   (slow cancellations, idle sessions) categories, each confidence-weighted —
   see `claims.json`'s `recoverable_gpu_hours.basis`.

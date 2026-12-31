@@ -133,7 +133,7 @@ def build_jobs_and_gpus(sched: pd.DataFrame, dcgm: pd.DataFrame) -> tuple[pd.Dat
 
 def node_failure_stats(jobs: pd.DataFrame, gpus: pd.DataFrame) -> pd.DataFrame:
     gj = gpus.merge(jobs[["id_job", "state_name", "id_user", "exit_status", "time_end"]], on="id_job", how="left")
-    gj = gj.drop_duplicates("id_job")  # one row per job per node for failure attribution
+    gj = gj.drop_duplicates(["id_job", "Node"])  # one row per job per node for failure attribution
     stats = gj.groupby("Node").agg(
         n_jobs=("id_job", "count"),
         n_users=("id_user", "nunique"),
